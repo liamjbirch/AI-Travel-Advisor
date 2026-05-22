@@ -1,0 +1,126 @@
+export const translations = {
+  en: {
+    // Header
+    howItWorks: "How It Works",
+    contactUs: "Contact Us",
+    newSearch: "New Search",
+    // Search Form
+    tagline: "Your Next Adventure Awaits.",
+    subTagline: "Your guide to unforgettable travel experiences.",
+    destination: "Destination (City or Airport)",
+    destinationPlaceholder: "e.g., Paris, France or JFK Airport",
+    budget: "Budget Level",
+    dateRange: "Date Range",
+    from: "From",
+    to: "To",
+    willingToTravel: "Willing to travel up to",
+    experienceLevel: "Your Travel Experience Level",
+    newbie: "Newbie",
+    pro: "Seasoned Pro",
+    limitations: "Special Travel Limitations (Optional)",
+    limitationsPlaceholder: "e.g., accessibility needs, dietary restrictions",
+    searchButton: "Find My Adventure",
+    // Results
+    resultsTitle: "Your Personalized Adventures",
+    // Modal
+    bookingInfo: "Booking Information",
+    bookNow: "Book Now",
+    close: "Close",
+    // How It Works
+    hiwTitle: "How Wander Works",
+    hiwSubTitle: "Discovering your dream trip is as easy as 1-2-3.",
+    step1Title: "Tell Us Your Dream",
+    step1Desc: "Fill out our simple form with your destination, budget, travel style, and dates.",
+    step2Title: "AI-Powered Magic",
+    step2Desc: "Our smart AI analyzes your preferences to curate a personalized list of unique experiences.",
+    step3Title: "Explore & Book",
+    step3Desc: "Browse your custom itinerary, view details, and book your adventures with ease.",
+    // Contact Us
+    contactTitle: "Get In Touch",
+    contactSubTitle: "Have questions or feedback? We'd love to hear from you.",
+    name: "Name",
+    namePlaceholder: "Your Name",
+    email: "Email",
+    emailPlaceholder: "your@email.com",
+    message: "Message",
+    messagePlaceholder: "Your message here...",
+    sendMessage: "Send Message",
+    messageSuccess: "Thank you! Your message has been sent.",
+    // Ad
+    adText: "Ready for a new journey?",
+    adButton: "Click here to start a new search",
+    // Error
+    geminiError: "We're sorry, there was a problem. It seemed our Travel Adventure Specialist stepped away. Please try again.",
+    tryAgain: "Try Again",
+    // Loading
+    loadingMessages: [
+      "Our experts are huddling together to figure out the best adventures for you...",
+      "Hang tight! We're putting the finishing touches on your ideal vacations...",
+      "Analyzing destinations and activities...",
+      "Crafting your personalized itinerary...",
+      "Just a few more moments...",
+    ],
+  },
+  es: {
+    // Header
+    howItWorks: "Cómo Funciona",
+    contactUs: "Contáctanos",
+    newSearch: "Nueva Búsqueda",
+    // Search Form
+    tagline: "Tu Próxima Aventura te Espera.",
+    subTagline: "Tu guía para experiencias de viaje inolvidables.",
+    destination: "Destino (Ciudad o Aeropuerto)",
+    destinationPlaceholder: "ej. París, Francia o Aeropuerto JFK",
+    budget: "Nivel de Presupuesto",
+    dateRange: "Rango de Fechas",
+    from: "Desde",
+    to: "Hasta",
+    willingToTravel: "Dispuesto/a a viajar hasta",
+    experienceLevel: "Tu Nivel de Experiencia de Viaje",
+    newbie: "Novato",
+    pro: "Experto/a",
+    limitations: "Limitaciones Especiales de Viaje (Opcional)",
+    limitationsPlaceholder: "ej. necesidades de accesibilidad, restricciones dietéticas",
+    searchButton: "Encuentra Mi Aventura",
+    // Results
+    resultsTitle: "Tus Aventuras Personalizadas",
+    // Modal
+    bookingInfo: "Información de Reserva",
+    bookNow: "Reservar Ahora",
+    close: "Cerrar",
+    // How It Works
+    hiwTitle: "Cómo Funciona Wander",
+    hiwSubTitle: "Descubrir el viaje de tus sueños es tan fácil como 1-2-3.",
+    step1Title: "Cuéntanos Tu Sueño",
+    step1Desc: "Completa nuestro sencillo formulario con tu destino, presupuesto, estilo de viaje y fechas.",
+    step2Title: "Magia con IA",
+    step2Desc: "Nuestra IA inteligente analiza tus preferencias para crear una lista personalizada de experiencias únicas.",
+    step3Title: "Explora y Reserva",
+    step3Desc: "Navega por tu itinerario personalizado, ve los detalles y reserva tus aventuras fácilmente.",
+    // Contact Us
+    contactTitle: "Ponte en Contacto",
+    contactSubTitle: "Tienes preguntas o comentarios? Nos encantaría saber de ti.",
+    name: "Nombre",
+    namePlaceholder: "Tu Nombre",
+    email: "Correo Electrónico",
+    emailPlaceholder: "tu@email.com",
+    message: "Mensaje",
+    messagePlaceholder: "Tu mensaje aquí...",
+    sendMessage: "Enviar Mensaje",
+    messageSuccess: "¡Gracias! Tu mensaje ha sido enviado.",
+    // Ad
+    adText: "¿Listo/a para un nuevo viaje?",
+    adButton: "Haz clic aquí para iniciar una nueva búsqueda",
+    // Error
+    geminiError: "Lo sentimos, hubo un problema. Parece que nuestro Especialista en Aventuras de Viaje se ausentó. Por favor, inténtalo de nuevo.",
+    tryAgain: "Intentar de Nuevo",
+    // Loading
+    loadingMessages: [
+      "Nuestros expertos se están reuniendo para encontrar las mejores aventuras para ti...",
+      "¡Espera un poco! Estamos dando los toques finales a tus vacaciones ideales...",
+      "Analizando destinos y actividades...",
+      "Creando tu itinerario personalizado...",
+      "Solo unos momentos más...",
+    ],
+  },
+};
